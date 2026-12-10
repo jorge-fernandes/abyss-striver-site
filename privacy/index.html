@@ -16,10 +16,10 @@ footer{margin-top:48px;color:var(--muted);font-size:14px}
 </head>
 <body><main>
 <h1>Abyss Striver – Privacy Policy</h1>
-<p><strong>Effective date:</strong> 2026-12-04 · <strong>Version:</strong> 7 (offline build)</p>
-<p>Abyss Striver ("the game") is developed and published by Nocturnhold Games, the trading name of Jorge Fernandes, an individual developer based in the European Union ("we", "us"). This policy explains what the game does with your data. The short version: the current release collects nothing and sends nothing.</p>
+<p><strong>Effective date:</strong> 2026-12-09 · <strong>Version:</strong> 8</p>
+<p>Abyss Striver ("the game") is developed and published by Nocturnhold Games, the trading name of Jorge Fernandes, an individual developer based in the European Union ("we", "us"). This policy explains what the game does with your data. The short version: the game itself collects nothing. If you choose to sign in to Google Play Games, Google receives your Daily Descent and Weekly Trial depths and your achievements, as described in section 4.</p>
 <h2>1. Data we collect</h2>
-<p><strong>None.</strong> The game does not collect, store on our servers, or share any personal data. It has no account system, no analytics, no advertising, no crash reporting and no network access of its own (the update check in section 4 is done by the Play Store app). On Android the game asks for one permission, to show notifications, and only when you turn on the optional reminders (it may also keep them across a restart of the phone). Reminders are scheduled on your device; nothing is sent anywhere.</p>
+<p><strong>None by us.</strong> We do not collect, store on our servers, or share any personal data. The game has no account system of its own, no analytics, no advertising and no crash reporting. It talks to Google only through apps already on your device: the Play Store app for updates, and, if you choose to sign in, the Google Play Games service (section 4). On Android the game asks for one permission, to show notifications, and only when you turn on the optional reminders (it may also keep them across a restart of the phone). Reminders are scheduled on your device; nothing is sent anywhere.</p>
 <h2>2. Data stored on your device</h2>
 <p>The game saves your progress locally, in the app's private storage on your device. These are the files it writes:</p>
 <ul>
@@ -30,19 +30,31 @@ footer{margin-top:48px;color:var(--muted);font-size:14px}
 <li>the Demon lords page (<code>lords.json</code>: each demon lord banished, at what depth, by which hero and on what date);</li>
 <li>the nemesis (<code>nemesis.json</code>: which rival killed your last hero, and that hero's name);</li>
 <li>the fallen hero's cache (<code>fallen_cache.json</code>: one item left behind for a later hero, with the depth and that hero's name);</li>
+<li>Play Games scores waiting to be sent (<code>play_pending.json</code>: for the current day's Daily Descent and week's Weekly Trial only, the depth and the date or week; deleted once sent, once the day or week is over, or when you turn Play Games off);</li>
 <li>the playtest log (<code>runs.jsonl</code>: one line per finished run with the seed, difficulty, race and body type, depth, level, title, kills, bosses, gold, turns, potions left, masteries, weapons in hand, battles, flees, rests, play time and per-floor counters; no hero names; at most 300 runs are kept);</li>
-<li>settings (<code>settings.cfg</code>: language, volumes, text speed, vibration, which first-time tips you have seen, your last hero's name and look, the date you last opened the game, and whether reminders are on).</li>
+<li>settings (<code>settings.cfg</code>: language, volumes, text speed, vibration, which first-time tips you have seen, your last hero's name and look, the date you last opened the game, whether reminders are on, and whether Play Games is on).</li>
 </ul>
 <p>These files never leave your device. Uninstalling the game deletes them. On Android, the game opts out of system backups (<code>allowBackup=false</code>), so they are not copied to Google's backup service either. The hero names you type are only shown back to you; please avoid entering other people's personal information.</p>
 <p>Two buttons copy text to your device's clipboard, and only when you press them: <strong>Copy playtest log</strong> in Settings, and <strong>Copy seed</strong> on the death screen. The game sends that text nowhere. It is there for you to paste into an e-mail or a message if you choose to, for example when a tester sends us the log. A third button, <strong>Send feedback</strong> in Settings, opens your own e-mail app with a message addressed to us that you can read and edit before sending; it is prefilled with the game's version, your Android version, your device model and the game's language, nothing else. Sending it is your choice, and your e-mail address then reaches us like any e-mail; we use it only to answer you.</p>
 <h2>3. Children</h2>
 <p>The game is not directed at children under 16 and contains fantasy violence. We do not knowingly collect data from anyone; see section 1.</p>
 <h2>4. Third parties</h2>
-<p>The game contains one Google library, Play In-App Updates, so that it can tell you when a new version is on Google Play. That library opens no connections of its own: it asks the Google Play Store app already on your device whether a newer version is available and, if you accept, the Play Store app downloads and installs it under Google's own terms, as for any update from Play. The game sends nothing and stores nothing about this. Apart from that the game contains no third-party SDKs. It is built with Godot Engine and uses open-licensed art, music and fonts; their notices are listed in the game under Credits → Licences.</p>
+<p>The game contains two Google libraries.</p>
+<p><strong>Play In-App Updates</strong>, so that it can tell you when a new version is on Google Play. That library opens no connections of its own: it asks the Google Play Store app already on your device whether a newer version is available and, if you accept, the Play Store app downloads and installs it under Google's own terms, as for any update from Play. The game sends nothing and stores nothing about this.</p>
+<p><strong>Google Play Games Services</strong>, for the Daily Descent and Weekly Trial leaderboards and the achievements. Using it is optional, and nothing in the game requires it.</p>
+<ul>
+<li><strong>When it is used:</strong> at launch, unless you turned it off in Settings › Play Games, the game asks Google Play Games whether you are already signed in on this device. It shows nothing unless you are. You can also sign in from Settings.</li>
+<li><strong>What Google receives if you are signed in:</strong> your Play Games player ID and profile (gamer tag and avatar); the depth each Daily Descent and Weekly Trial reaches, sent as you go deeper and when the run ends; the achievements you earn, including the ones earned on this device before you signed in; and, for Google's own purposes, analytics and diagnostics about the service.</li>
+<li><strong>Who sees it:</strong> other players see your gamer tag and depth on the public leaderboards, depending on your own Play Games profile settings. Google processes this data under its own privacy policy (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>).</li>
+<li><strong>What we keep:</strong> we see only what any player sees on the leaderboards, and we store nothing on servers of our own. We may hide a leaderboard entry that is plainly impossible (tampered).</li>
+<li><strong>Turning it off:</strong> Settings › Play Games › Off stops every call to Play Games from the game and deletes any scores waiting to be sent. Signing out, and deleting your Play Games data, is done in the Google Play Games app or your Google account.</li>
+</ul>
+<p>If you never sign in, nothing in this section applies, and the game sends nothing.</p>
+<p>Apart from these two libraries the game contains no third-party SDKs. It is built with Godot Engine and uses open-licensed art, music and fonts; their notices are listed in the game under Credits → Licences.</p>
 <h2>5. Future features</h2>
-<p>We plan to add optional features that would process some data: a leaderboard through Google Play Games Services, ads through Google AdMob (with consent asked first where the law requires it), and an in-app purchase through Google Play Billing. <strong>None of these is in the current release.</strong> Before any of them ships, this policy will be updated with what each one collects and why, and the in-app copy and the store listing will link to the new version.</p>
+<p>We plan to add optional ads through Google AdMob (with consent asked first where the law requires it) and an in-app purchase through Google Play Billing. <strong>Neither is in the current release.</strong> Before either ships, this policy will be updated with what each one collects and why, and the in-app copy and the store listing will link to the new version.</p>
 <h2>6. Your rights</h2>
-<p>Because we hold no personal data about you, there is nothing for us to access, correct, export or delete. If you believe the game has stored something it should not have, contact us and we will help.</p>
+<p>We hold no personal data about you, so there is nothing for us to access, correct, export or delete. Data held by Google Play Games (section 4) is yours to see, export and delete through your Play Games profile and your Google account. If you believe the game has stored something it should not have, contact us and we will help.</p>
 <h2>7. Changes</h2>
 <p>We will post changes to this page and update the effective date above. Material changes will also be mentioned in the game's update notes.</p>
 <p>Version 2 (2026-10-16): lists every file the game writes and the two clipboard buttons. Nothing changed in what is collected: still nothing.</p>
@@ -51,6 +63,7 @@ footer{margin-top:48px;color:var(--muted);font-size:14px}
 <p>Version 5 (2026-11-05): the game can ask the Google Play Store app on your device whether a newer version is available and, if you accept, the Play Store app downloads it (section 4). The game still sends nothing and collects nothing.</p>
 <p>Version 6 (2026-11-05): the Send feedback button in Settings, which opens your own mail app with a message you can edit (section 2). Nothing changed in what the game collects: still nothing.</p>
 <p>Version 7 (2026-12-04): the game keeps up to three runs in progress, one of each kind, in <code>run.json</code>, <code>daily_run.json</code> and <code>weekly_run.json</code> (section 2). Nothing changed in what the game collects: still nothing.</p>
+<p>Version 8 (2026-12-09): optional Google Play Games for the Daily Descent and Weekly Trial leaderboards and the achievements (section 4): what Google receives if you sign in, who sees it, and how to turn it off. Without signing in, nothing changed: the game sends nothing.</p>
 <h2>8. Contact</h2>
 <p>Nocturnhold Games (Jorge Fernandes) · e-mail: <a href="mailto:jorge.fernandes.dev@gmail.com">jorge.fernandes.dev@gmail.com</a></p>
 <p>Online copy: <a href="https://jorge-fernandes.github.io/abyss-striver-site/privacy/">jorge-fernandes.github.io/abyss-striver-site/privacy/</a></p>
